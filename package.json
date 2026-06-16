@@ -1,0 +1,27 @@
+{
+  "name": "fubuki",
+  "displayName": "Fubuki",
+  "description": "A blue/cyan color theme inspired by winter snowstorm (吹雪)",
+  "version": "1.0.0",
+  "publisher": "fuyualice",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Fubuki Light",
+        "uiTheme": "vs",
+        "path": "./themes/fubuki-light-color-theme.json"
+      },
+      {
+        "label": "Fubuki Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fubuki-dark-color-theme.json"
+      }
+    ]
+  }
+}
